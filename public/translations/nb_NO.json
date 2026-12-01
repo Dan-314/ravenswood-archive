@@ -857,7 +857,7 @@
     "slayer": {
       "ability": "Én gang per spill, i løpet av dagen, velg en spiller offentlig: Hvis de er Demonen, dør de.",
       "flavor": "Dø.",
-      "name": "Dragedreper"
+      "name": "Demonjeger"
     },
     "snakecharmer": {
       "ability": "Hver natt, velg en levende spiller: En valgt Demon bytter roller og lagtilhørighet med deg og blir deretter forgiftet.",
@@ -1290,7 +1290,7 @@
     "lilmonsta-scarletwoman": "Hvis Lille Monster dør med 5 eller flere spillere i live, passer Skarlagenskvinnen på Lille Monster resten av spillet.",
     "lilmonsta-vizier": "Hvis Vesiren passer på Lille Monster, dør de når de henrettes.",
     "lleech-mastermind": "Hvis Konspiratøren er i live og Iigle-verten dør ved henrettelse, lever Iiglen, men mister egenskapen sin.",
-    "lleech-slayer": "Hvis Dragedreperen dreper Iigle-verten, dør verten.",
+    "lleech-slayer": "Hvis Demonjegeren dreper Iigle-verten, dør verten.",
     "lordoftyphon-summoner": "Hvis en Tyfonfyrste blir manet frem, må de være nabo til en Undersått, og den andre naboen blir en ond Undersått.",
     "magician-marionette": "Hvis Magikeren er i live, vet ikke Demonen hvilken nabo som er Marionetten.",
     "magician-spy": "Når Spionen ser Grimoire, fjernes Demonens og Magikerens rollebrikker.",
