@@ -911,8 +911,8 @@
     "sweetheart": {
       "ability": "Når du dør, er 1 spiller full fra nå av.",
       "flavor": "Jeg kommer aldri til å glemme henne. Aldri.",
-      "name": "Kjæreste",
-      "other": "Hvis Kjæresten døde, blir en spiller umiddelbart full. Hvis du ikke har gjort dette ennå, gjør det nå. :reminder:"
+      "name": "Elskling",
+      "other": "Hvis Elsklingen døde, blir en spiller umiddelbart full. Hvis du ikke har gjort dette ennå, gjør det nå. :reminder:"
     },
     "tealady": {
       "ability": "Hvis begge dine levende naboer er gode, kan de ikke dø.",
